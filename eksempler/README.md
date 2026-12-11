@@ -19,9 +19,10 @@ for eksempel `1_start.kvittering.json`. README i katalogen forklarer situasjonen
 | [11_feil_per_person](11_feil_per_person) | Feil hos enkeltpersoner, mens resten går gjennom |
 | [12_avvist_innsending](12_avvist_innsending) | Innsending som avvises fordi den ikke følger skjemaet |
 | [13_annullering](13_annullering) | Feil person sendt inn, annullert med tom tidslinje |
+| [14_rettelse_foer_opphold](14_rettelse_foer_opphold) | Rettelse tilbake i tid over et opphold, med en annen arbeidsgiver i oppholdet |
 
 Innsendingen i `12_avvist_innsending/1_sluttaarsak_uten_sluttdato.json` er med vilje ugyldig. Alle de andre følger
-skjemaet.
+skjemaet. I `14_rettelse_foer_opphold` sender to arbeidsgivere for samme person, hver i sine innsendinger.
 
 ## Testdata
 
@@ -35,7 +36,7 @@ stemmer. Alle Tenor-personene og -virksomhetene vi bruker, står i [`testdata/te
 | 24897297651 | Skamfull Ungdom | 1972 | 02, 11 |
 | 71888500566 | Nær Journal | 1985 (D-nummer) | 03 |
 | 08840897533 | Livstrett Gullmynt | 2008 | 04, 12 |
-| 11879399752 | Justerbar Fluktstol | 1993 | 05, 09 |
+| 11879399752 | Justerbar Fluktstol | 1993 | 05, 09, 14 |
 | 06838799319 | Urokkelig Brudgom | 1987 | 06, 11, 12 |
 | 07835797877 | Klartenkt Mandagsbil | 1957 | 06 (alderspensjon) |
 | 22827399160 | Enkel Plekter | 1973 | 06, 10 |
@@ -50,7 +51,7 @@ stemmer. Alle Tenor-personene og -virksomhetene vi bruker, står i [`testdata/te
 | Organisasjonsnummer | Navn | Virksomhet | Brukes i |
 |---|---|---|---|
 | 313683257 | Utgått Autonom Piggsvin | Organisasjonsledd i staten, forsvarsaktiviteter | Alle unntatt 09 |
-| 312705230 | Samarbeidsvillig Pratsom Kaiman | Apotek | 09 |
+| 312705230 | Samarbeidsvillig Pratsom Kaiman | Apotek | 09, 14 |
 
 ## Slik er kvitteringene laget
 
