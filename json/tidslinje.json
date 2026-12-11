@@ -145,7 +145,7 @@
     },
     "tidslinje": {
       "title": "Tidslinje",
-      "description": "Tidslinjen for personen hos arbeidsgiveren fra og med gjelderFraOgMed. Alt SPK har fra og med denne datoen erstattes av periodene her, og en tom periodeliste fjerner alt. Er personen rapportert ved en feil, sendes tom periodeliste fra første dag SPK har for personen, og timene rettes til 0. Utelates når tidslinjen ikke er endret.",
+      "description": "Tidslinjen for personen hos arbeidsgiveren fra og med gjelderFraOgMed. Alt SPK har for personen hos arbeidsgiveren fra og med denne datoen erstattes av periodene her, og en tom periodeliste fjerner alt. Er personen rapportert ved en feil, sendes tom periodeliste fra første dag SPK har for personen, og timene rettes til 0. Utelates når tidslinjen ikke er endret.",
       "type": "object",
       "properties": {
         "gjelderFraOgMed": {

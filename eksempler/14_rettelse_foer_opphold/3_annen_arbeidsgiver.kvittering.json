@@ -1,0 +1,14 @@
+{
+  "versjon" : "3.0.0-SNAPSHOT",
+  "innsendingsId" : "rettelse-foer-opphold-3",
+  "mottaksreferanse" : "2a3ca802-3337-3e8d-948c-7766ecbf3bd8",
+  "mottakstidspunkt" : "2026-04-08T10:00:00Z",
+  "status" : "FERDIG",
+  "feil" : [ ],
+  "personer" : [ {
+    "indeks" : 0,
+    "status" : "OK",
+    "koblinger" : [ ],
+    "feil" : [ ]
+  } ]
+}
